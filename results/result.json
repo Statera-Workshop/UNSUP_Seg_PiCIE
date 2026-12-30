@@ -1,0 +1,17 @@
+{
+ "name": "unsb_picie",
+ "group": "B11",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no loss decrease",
+ "metric": "val mIoU (19 clusters, Hungarian-matched)",
+ "value": 0.0487,
+ "chance": 0.0926,
+ "first10_loss": 1.67905,
+ "last10_loss": 5.63595,
+ "gpu_h": 0.005,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 08:18",
+ "notes": "PiCIE (Cho et al. 2021): head (2-layer 1x1 conv, 64-d) on the frozen features; every 300 steps k-means (19) on the head output of 20 frames; cross-view loss: photometric jitter view and flipped view (equivariance by flipping back) each classified by cosine to the other view's centroids (T 0.1); 5027 train / 2981 val frames; reference = k-means on the frozen features; 3000 steps; seed 777"
+}
